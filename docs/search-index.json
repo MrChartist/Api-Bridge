@@ -2659,6 +2659,17 @@
     },
     {
       "headings": [
+        "Connect",
+        "What it uses",
+        "If it does not connect"
+      ],
+      "kind": "guide",
+      "path": "docs/guides/option-hub.md",
+      "text": "Option Hub is a separate Mr. Chartist project: a browser terminal for Indian options, with option chains, OI, volatility, charts and a strategy builder. It can read its data from the Bridge, so you log in to your broker once, here, and use it there too. Connect a broker in the...",
+      "title": "Option Hub (option chains, OI and strategy pages)"
+    },
+    {
+      "headings": [
         "When it runs",
         "What it reports",
         "Where you see it",

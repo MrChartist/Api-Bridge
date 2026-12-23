@@ -32,7 +32,7 @@ Every Indian broker has its own login, its own API, its own symbols and its own 
 - **Honest data.** Every price says where it came from, how old it is and whether the source is official. Delayed or end-of-day data, Yahoo included, is never used for an order, a risk check, a paper fill or an alert.
 - **Paper first.** A live order needs eight separate opt-ins, and one command stops live orders everywhere.
 - **Local only.** It listens on `127.0.0.1`, keeps your broker secrets encrypted on your own disk, sends no telemetry, and has no server of ours in the loop.
-- **Works with what you already use.** Excel, Google Sheets, AmiBroker, TradingView, Claude and Cursor (over MCP), Python and Node.
+- **Works with what you already use.** Excel, Google Sheets, AmiBroker, TradingView, [Option Hub](docs/guides/option-hub.md), Claude and Cursor (over MCP), Python and Node.
 
 <table>
 <tr><th align="left">Without the Bridge</th><th align="left">With the Bridge</th></tr>
@@ -332,7 +332,7 @@ Every error has a stable `code` and a `requestId`. When you report a problem, in
 
 ## What it does not do
 
-- It is a **connection layer**, not a trading desk: no analytics, scanners, journal or strategies. Build those on top of the API.
+- It is a **connection layer**, not a trading desk: no analytics, scanners, journal or strategies. Build those on top of the API, or connect [Option Hub](docs/guides/option-hub.md) for option chains, OI and strategies.
 - It gives **no financial advice** and does not recommend trades.
 - It does **not** provide free real-time market data.
 - It does **not** make a beta broker safe for live trading. Try it in paper mode and check figures against your broker.

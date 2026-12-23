@@ -48,6 +48,7 @@ On Windows, run the commands in PowerShell, and read [windows.md](windows.md) fo
 | [typescript.md](typescript.md) | Node and TypeScript SDK |
 | [collections.md](collections.md) | Named, tagged lists of instruments and option universes (rolling expiry, ATM strike) for downloads, recordings, sheets and Python; import, export, size estimate |
 | [excel-sheets.md](excel-sheets.md) | Excel `WEBSERVICE`, Power Query, Google Sheets |
+| [option-hub.md](option-hub.md) | Option Hub, the option-chain terminal: read its chains, charts and live index prices from the Bridge |
 | [mcp.md](mcp.md) | Claude Desktop, Claude Code, Cursor (MCP) |
 | [chatgpt-openai.md](chatgpt-openai.md) | ChatGPT and OpenAI function calling |
 | [expose-alerts.md](expose-alerts.md) | Letting TradingView alerts and a Google Sheet reach the Bridge through a tunnel or proxy without exposing the dashboard: `mc-bridge expose`, the safe layout, provider recipes, tests |

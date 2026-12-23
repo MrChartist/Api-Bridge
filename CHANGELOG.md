@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Guide: [Option Hub](docs/guides/option-hub.md), the Mr. Chartist option-chain terminal, can now read chains, expiries, candles and live index prices from the Bridge (read only).
 - Settings left by an older version: `backup.enabled`, `backup.autoFallback`, `backup.providers` and `notify.targets` are now ignored with a note instead of stopping the start (no data source is switched on by them). When a settings file is not valid, the command line names the file it read and says what to do.
 - Licence: MIT is replaced by the [GNU Affero General Public License v3.0](LICENSE) (`AGPL-3.0-only`). Copies already received under MIT stay MIT.
 - Removed: the Postman and Bruno collections (`docs/collections`, `scripts/gen-collections.mjs`), ROADMAP.md, SUPPORT.md and CODE_OF_CONDUCT.md.
