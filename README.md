@@ -2,6 +2,11 @@
 
 # API Bridge
 
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.** Work continues in [Option Hub](https://github.com/MrChartist/india-s-best-option-hub), and the Bridge's most useful features are being rebuilt there in stages. Option Hub does **not** replace everything here yet.
+>
+> The code stays available under its licence, but it gets no more updates, broker fixes or security fixes. At the time of archiving some of its packages have known security problems (`npm audit` lists them). Do not use it for live orders, and do not expose it to the internet.
+
 **One local API in front of every Indian broker you use.** Spreadsheets, scripts, charts and AI assistants share one rate-limited connection per broker, and every order is a practice order until you deliberately switch live trading on.
 
 <p><img alt="status: beta" src="https://img.shields.io/badge/status-beta-EE6125?style=flat-square&labelColor=06080A"> <img alt="41 brokers" src="https://img.shields.io/badge/brokers-41-EE6125?style=flat-square&labelColor=06080A"> <img alt="22 MCP tools" src="https://img.shields.io/badge/MCP_tools-22-EE6125?style=flat-square&labelColor=06080A"> <img alt="Node 22.12 or newer" src="https://img.shields.io/badge/node-%E2%89%A5%2022.12-F4F5F0?style=flat-square&labelColor=06080A"> <img alt="licence AGPL-3.0" src="https://img.shields.io/badge/licence-AGPL--3.0-F4F5F0?style=flat-square&labelColor=06080A"> <img alt="listens on 127.0.0.1:4300" src="https://img.shields.io/badge/listens_on-127.0.0.1%3A4300-F4F5F0?style=flat-square&labelColor=06080A"></p>

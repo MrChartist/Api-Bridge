@@ -37,7 +37,7 @@
       ],
       "kind": "doc",
       "path": "README.md",
-      "text": "One local API in front of every Indian broker you use. Spreadsheets, scripts, charts and AI assistants share one rate-limited connection per broker, and every order is a practice order until you deliberately switch live trading on. Version 2.0.0 · Status: beta · Runs on your own...",
+      "text": "> [!IMPORTANT] > This project is archived and no longer maintained. Work continues in Option Hub, and the Bridge's most useful features are being rebuilt there in stages. Option Hub does not replace everything here yet. > > The code stays available under its licence, but it gets...",
       "title": "API Bridge"
     },
     {
