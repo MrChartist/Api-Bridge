@@ -37,7 +37,7 @@
       ],
       "kind": "doc",
       "path": "README.md",
-      "text": "One local API in front of every Indian broker you use. Spreadsheets, scripts, charts and AI assistants share one rate-limited connection per broker, and every order is a practice order until you deliberately switch live trading on. Version 2.0.0 · Status: beta · Runs on your own...",
+      "text": "> [!IMPORTANT] > This project is archived and no longer maintained. Work continues in Option Hub, and the Bridge's most useful features are being rebuilt there in stages. Option Hub does not replace everything here yet. > > The code stays available under its licence, but it gets...",
       "title": "API Bridge"
     },
     {
@@ -2656,17 +2656,6 @@
       "path": "docs/guides/operations.md",
       "text": "> Commands here start with mc-bridge. In a git checkout, run them as npm run bridge -- instead (why). What the Bridge does to stay up, what it tells you when something is wrong, and what to do about it. Everything here is for a Bridge on your own computer or server. Run...",
       "title": "Running the Bridge day to day"
-    },
-    {
-      "headings": [
-        "Connect",
-        "What it uses",
-        "If it does not connect"
-      ],
-      "kind": "guide",
-      "path": "docs/guides/option-hub.md",
-      "text": "Option Hub is a separate Mr. Chartist project: a browser terminal for Indian options, with option chains, OI, volatility, charts and a strategy builder. It can read its data from the Bridge, so you log in to your broker once, here, and use it there too. Connect a broker in the...",
-      "title": "Option Hub (option chains, OI and strategy pages)"
     },
     {
       "headings": [

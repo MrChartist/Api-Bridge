@@ -30,7 +30,6 @@ Orders are paper unless you ask for live and every opt-in is in place. Practise 
 
 - Excel and Google Sheets: [excel-sheets.md](guides/excel-sheets.md) shows `WEBSERVICE`, Power Query and an Apps Script.
 - AmiBroker: [amibroker.md](guides/amibroker.md) has the AFL and the import format.
-- Option Hub: [option-hub.md](guides/option-hub.md) connects the Mr. Chartist option-chain terminal in one click.
 - AI assistants: [mcp.md](guides/mcp.md) covers Claude Desktop, Claude Code and Cursor; [chatgpt-openai.md](guides/chatgpt-openai.md) covers ChatGPT and function calling.
 - Pick one with a key made for you: [connect.md](guides/connect.md) describes the dashboard's Connect page.
 - Tools that send the key in the request body: [compat-api.md](guides/compat-api.md) describes the `/api/v1` style.
